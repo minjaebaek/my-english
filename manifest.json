@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "My English",
+  "short_name": "My English",
+  "description": "내 영어 문장을 암기하고 복습하는 오프라인 앱",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#162444",
+  "background_color": "#f4f6fb",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
